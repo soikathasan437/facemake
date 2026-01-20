@@ -1,0 +1,23 @@
+body
+{
+  font-size: 20pt;
+}
+button{
+ text-align:center; font-size:40pt;color:#0000aa
+}
+input{
+ text-align:center; font-size:30pt
+}
+h1{
+text-align:center;  font-size:30pt
+}
+h2{
+ text-align:center;  font-size:30pt
+}
+p{
+  text-align:center;  font-size:  30pt;outline-color:#0000FF
+}
+letter-spacing:¹
+p{
+  opacity:10%
+}

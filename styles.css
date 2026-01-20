@@ -1,0 +1,36 @@
+button{
+  text-align:center;
+  background-color:Green;
+  border-color:Red;
+  border-radius:20px;
+  background-size:1px;
+  padding:10px 20px;
+}
+
+}
+center{
+  border-radius:30px;
+  border-color:SteelBlue;
+  background-color:Red;
+  size:20px;
+}
+/* সব বাটনের জন্য কমন স্টাইল */
+button {
+    display: block;        /* এর ফলে বাটনগুলো একটির নিচে আরেকটি বসবে */
+    width: 280px;          /* সব বাটনের চওড়া বা উইডথ একই হবে */
+    padding: 12px;         /* বাটনের ভেতর লেখা থেকে বর্ডারের দূরত্ব */
+    margin: 15px auto;     /* বাটনগুলো মাঝখানে থাকবে এবং উপর-নিচে গ্যাপ হবে */
+    border: 2px solid #fff;/* সাদা বর্ডার */
+    border-radius: 50px;   /* বাটনগুলো ক্যাপসুলের মতো গোল দেখাবে */
+    font-size: 16px;       /* লেখার সাইজ */
+    font-weight: bold;     /* লেখা মোটা হবে */
+    cursor: pointer;       /* মাউস নিলে হাতের চিহ্ন আসবে */
+    color: white;          /* লেখার রঙ সাদা */
+}
+
+/* আপনার দেওয়া আলাদা ক্লাস অনুযায়ী রঙ */
+.btn-1 { background-color: #ff4757; } /* লালচে */
+.btn-2 { background-color: #2ed573; } /* সবুজ */
+.btn-3 { background-color: #1e90ff; } /* নীল */
+.btn-4 { background-color: #3b5998; } /* ফেসবুক নীল */
+
